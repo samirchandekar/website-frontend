@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    width: 100%;
+    height: 70px;
+    position: fixed;
+    top: 0;
+    border: 1px solid grey;
+    background:linear-gradient(to left, Orange, white);
+    animation-name: anim;
+    animation-duration: 2s;
+}
+
+@keyframes anim {
+    from{
+        opacity: 0.4;
+        top: -200px;
+    }
+    to{
+        opacity: 1;
+        top: 1px;
+    }
+}
+
+.nav-bar{
+    display: flex;
+    justify-content: space-between;
+}
+
+.unordered-list{
+    display: flex;
+    list-style: none;
+}
+
+.search-bar{
+    width: 50%;
+    margin: 10px;
+    border-radius: 15px;
+}
+
+.list1{
+    padding: 24.5px;
+    width: 140px;
+    /* border: 1px solid grey; */
+    text-align: center;
+}
+.list1:hover{
+    background-color: rgb(244, 190, 124);
+}
+a{
+    text-decoration: none;
+}
+
+.inbox{
+    display: none;
+}
+.drop-toggler:hover .inbox{
+    display: inline-block;
+}
+
+.unordered-list2{
+    position: absolute;
+    top: 69px;
+    right: 140px;
+    width: 140px;
+    /* border: 1px solid grey; */
+    list-style: none;
+}
+
+.list2{
+    padding: 15px;
+    /* border: 1px solid grey; */
+    background-color: transparent;
+}
+.list2:hover{
+    background-color: rgb(244, 190, 124);
+}
+
+
+.internal{
+    width: 100%;
+    
+}
+
+.internal-cont{
+    width: 100%;
+
+}
+
+.img2{
+    margin-top: 80px;
+    margin-left: 30px;
+    border-radius: 15px;
+    position: fixed;
+    top: 0;
+    animation-name: amim;
+    animation-duration: 2s;
+    /* animation-delay: 1s; */
+}
+
+
+@keyframes amim {
+    from{
+        opacity: 0.4;
+        top: -200px;
+    }
+    to{
+        opacity: 1;
+        top: 0px;
+    }
+}
